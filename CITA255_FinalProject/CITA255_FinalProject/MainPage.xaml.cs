@@ -9,16 +9,30 @@
             InitializeComponent();
         }
 
-        private void OnCounterClicked(object? sender, EventArgs e)
+        // Navigation to all pages by button.
+        private async void OnBleachClicked(object sender, EventArgs e)
         {
-            count++;
+            await Shell.Current.GoToAsync(nameof(BleachPage));
+        }
 
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
+        private async void OnBerserkClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(BerserkPage));
+        }
 
-            SemanticScreenReader.Announce(CounterBtn.Text);
+        private async void OnBlackCloverClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(BlackCloverPage));
+        }
+
+        private async void OnDragonBallClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(DragonBallPage));
+        }
+
+        private async void OnNarutoClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(NarutoPage));
         }
     }
 }
